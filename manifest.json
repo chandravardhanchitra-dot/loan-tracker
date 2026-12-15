@@ -1,0 +1,1 @@
+{"id":"./","name":"Loan Tracker","short_name":"Loans","description":"Private record book for loans, interest and repayments.","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#f3f6f3","theme_color":"#176b50","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
